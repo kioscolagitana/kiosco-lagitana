@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kiosco La Gitana</title>
+    <link rel="stylesheet" href="style/style.css">
+</head>
+
+<body>
+
+    <!-- PORTADA Y HEADER -->
+    <header class="portada">
+        <img src="imagenes/logo.jpg" alt="Kiosco La Gitana" class="logo">
+        <h1>Kiosco La Gitana</h1>
+        <p>🍔 Comidas rápidas | 🥤 Bebidas | 🍬 Snacks | 🍫 Golosinas</p>
+        <p>📍 Curapaligüe 1417 - Tapiales</p>
+        <a class="whatsapp" href="https://wa.me/541137014615" target="_blank" rel="noopener noreferrer">
+            Pedir por WhatsApp 💬
+        </a>
+    </header>
+
+    <!-- BIENVENIDA -->
+    <section class="bienvenida">
+        <h2>¡Bienvenidos a Kiosco La Gitana! 🍔🥤</h2>
+        <p>Elegí tu producto y hacé tu pedido fácil y rápido.</p>
+    </section>
+
+    <!-- SLIDER / CAROUSEL -->
+    <div class="slider">
+        <div class="slide activo">🌭 Súper Pancho a solo <strong>$1300</strong></div>
+        <div class="slide">🍔 Hamburguesas con cheddar desde <strong>$4500</strong></div>
+        <div class="slide">☕ Café + Medialuna por <strong>$2800</strong></div>
+        <div class="slide">🍷 Gran variedad de vinos y cervezas bien frías</div>
+    </div>
+
+    <!-- BANNER PRINCIPAL -->
+    <section class="banner">
+        <div class="banner-texto">
+            <h2>¡Lo mejor en comidas rápidas y minutas!</h2>
+            <p>🍔 Comidas rápidas • 🥤 Bebidas • 🍬 Golosinas • 🍺 Cervezas • 🍷 Vinos</p>
+            <a href="#productos" class="boton-banner">Ver Productos</a>
+        </div>
+    </section>
+
+    <!-- BUSCADOR -->
+    <section class="buscador">
+        <input type="text" id="buscar" placeholder="🔍 Buscar productos...">
+    </section>
+
+    <!-- PROMOCIONES DEL DÍA -->
+    <section class="promociones">
+        <h2>🔥 Promociones del día 🔥</h2>
+        <div class="producto">
+            <h3>🌭 Súper Pancho</h3>
+            <p>$1300</p>
+        </div>
+        <div class="producto">
+            <h3>🍔 Hamburguesa Simple</h3>
+            <p>$4500</p>
+        </div>
+        <div class="producto">
+            <h3>☕ Café + Medialuna</h3>
+            <p>$2800</p>
+        </div>
+        <div class="producto">
+            <h3>🍟 Salchipapas</h3>
+            <p>$4000</p>
+        </div>
+    </section>
+
+    <!-- PRODUCTOS DESTACADOS -->
+    <section class="destacados">
+        <h2>⭐ Productos Destacados ⭐</h2>
+        
+        <div class="destacado">
+            <img src="imagenes/super-pancho.jpg" alt="Súper Pancho">
+            <h3>Súper Pancho</h3>
+            <p>$1300</p>
+        </div>
+
+        <div class="destacado">
+            <img src="imagenes/hamburguesa.jpg" alt="Hamburguesa con Cheddar">
+            <h3>Hamburguesa con Cheddar</h3>
+            <p>Desde $4500</p>
+        </div>
+
+        <div class="destacado">
+            <img src="imagenes/cafe.jpg" alt="Café + Medialuna">
+            <h3>Café + Medialuna</h3>
+            <p>$2800</p>
+        </div>
+    </section>
+
+    <!-- CATEGORÍAS Y PRODUCTOS -->
+    <section id="productos">
+        <h2>Nuestros productos</h2>
+
+        <nav class="categorias">
+            <a href="#hamburguesas">🍔 Comidas</a>
+            <a href="#empanadas">🥟 Caseros</a>
+            <a href="#cafeteria">☕ Café</a>
+            <a href="#bebidas">🥤 Bebidas</a>
+        </nav>
+
+        <div class="tarjetas">
+
+            <!-- COMIDAS RÁPIDAS -->
+            <div class="producto" id="hamburguesas">
+                <span class="etiqueta">🔥 Más vendido</span>
+                <h3>🍔 Hamburguesa con cheddar</h3>
+                <p>Medallón con cheddar, rica y abundante.</p>
+                <h4>Desde $4500</h4>
+                <button class="agregar" data-nombre="Hamburguesa simple con cheddar" data-precio="4500">Simple - $4.500</button>
+                <button class="agregar" data-nombre="Hamburguesa doble con cheddar" data-precio="6000">Doble - $6.000</button>
+                <button class="agregar" data-nombre="Hamburguesa triple con cheddar" data-precio="7500">Triple - $7.500</button>
+            </div>
+
+            <div class="producto">
+                <img src="imagenes/patynesa.jpg" alt="Patynesa con jamón y queso">
+                <span class="etiqueta">🔥 Recomendado</span>
+                <h3>🥪 Patynesa con jamón y queso</h3>
+                <p>Crocante, abundante y llena de sabor.</p>
+                <h4>$4000</h4>
+                <button class="agregar" data-nombre="Patynesa con jamón y queso" data-precio="4000">Agregar al carrito 🛒</button>
+            </div>
+
+            <div class="producto">
+                <img src="imagenes/papas.jpg" alt="Cono de papas fritas">
+                <span class="etiqueta">⭐ Recomendado</span>
+                <h3>🍟 Cono de papas fritas</h3>
+                <p>Papas crocantes, ideales para acompañar tu pedido.</p>
+                <h4>$2500</h4>
+                <button class="agregar" data-nombre="Cono de papas fritas" data-precio="2500">Agregar al carrito 🛒</button>
+            </div>
+
+            <div class="producto">
+                <img src="imagenes/super-pancho.jpg" alt="Súper Pancho">
+                <span class="etiqueta">🔥 Más vendido</span>
+                <h3>🌭 Súper Pancho</h3>
+                <p>El clásico de Kiosco La Gitana con lluvia de papas.</p>
+                <h4>$1300</h4>
+                <button class="agregar" data-nombre="Súper pancho" data-precio="1300">Agregar al carrito 🛒</button>
+            </div>
+
+            <div class="producto">
+                <img src="imagenes/medialuna-rellena.jpg" alt="Medialuna rellena con jamón y queso">
+                <span class="etiqueta">⭐ Favorito</span>
+                <h3>🥐 Medialuna rellena con jamón y queso</h3>
+                <p>Calentita, abundante y perfecta para desayuno o merienda.</p>
+                <h4>$4000</h4>
+                <button class="agregar" data-nombre="Medialuna rellena con jamón y queso" data-precio="4000">Agregar al carrito 🛒</button>
+            </div>
+
+            <div class="producto">
+                <img src="imagenes/salchipapas.jpg" alt="Salchipapas">
+                <span class="etiqueta">⭐ Favorito</span>
+                <h3>🍟 Salchipapas</h3>
+                <p>Papas crocantes con salchicha, ideal para compartir.</p>
+                <h4>$4000</h4>
+                <button class="agregar" data-nombre="Salchipapas" data-precio="4000">Agregar al carrito 🛒</button>
+            </div>
+
+            <!-- CASEROS Y PLATOS -->
+            <div class="producto" id="empanadas">
+                <img src="imagenes/empanadas.jpg" alt="Empanadas caseras">
+                <span class="etiqueta">⭐ Caseras</span>
+                <h3>🥟 Empanadas</h3>
+                <p>Recién hechas, fritas o al horno.</p>
+                <h4>$1500</h4>
+                <button class="agregar" data-nombre="Empanadas" data-precio="1500">Agregar al carrito 🛒</button>
+            </div>
+
+            <div class="producto">
+                <h3>🥟 Empanadas cortadas a cuchillo</h3>
+                <p>Especiales y bien caseras.</p>
+                <button class="agregar" data-nombre="Empanadas cortadas a cuchillo" data-precio="2000">Agregar - $2.000</button>
+            </div>
+
+            <div class="producto">
+                <img src="imagenes/tortilla.jpg" alt="Tortilla de papa">
+                <span class="etiqueta">⭐ Casera</span>
+                <h3>🥔 Tortilla de papa</h3>
+                <p>Porción abundante, hecha como en casa.</p>
+                <h4>$2500</h4>
+                <button class="agregar" data-nombre="Tortilla de papa por porción" data-precio="2500">Agregar al carrito 🛒</button>
+            </div>
+
+            <div class="producto">
+                <img src="imagenes/guiso.jpg" alt="Guiso de lentejas">
+                <span class="etiqueta">🔥 Menú del día</span>
+                <h3>🍲 Guiso de lentejas</h3>
+                <p>Casero, abundante y con todo el sabor de casa.</p>
+                <h4>Porción $14.000</h4>
+                <button class="agregar" data-nombre="Guiso de lentejas por porción" data-precio="14000">Porción - $14.000</button>
+                <button class="agregar" data-nombre="Guiso de lentejas media porción" data-precio="8000">Media porción - $8.000</button>
+            </div>
+
+            <!-- CAFETERÍA -->
+            <div class="producto" id="cafeteria">
+                <h3>☕ Café</h3>
+                <p>Para acompañar la merienda.</p>
+                <button class="agregar" data-nombre="Café" data-precio="2000">Agregar - $2.000</button>
+            </div>
+
+            <div class="producto">
+                <h3>☕ Café + Medialuna</h3>
+                <p>Una combinación clásica para empezar el día.</p>
+                <button class="agregar" data-nombre="Café con medialuna" data-precio="2800">Agregar - $2.800</button>
+            </div>
+
+            <div class="producto">
+                <h3>☕ Café + Librito de grasa</h3>
+                <p>Ideal para acompañar el desayuno.</p>
+                <button class="agregar" data-nombre="Café con librito de grasa" data-precio="2500">Agregar - $2.500</button>
+            </div>
+
+            <div class="producto">
+                <h3>☕ Café + Bizcochuelo</h3>
+                <p>Una opción rica para la merienda.</p>
+                <button class="agregar" data-nombre="Café con bizcochuelo" data-precio="3000">Agregar - $3.000</button>
+            </div>
+
+            <div class="producto">
+                <h3>➕ Adicionales</h3>
+                <p>Sumale más sabor a tu pedido.</p>
+                <button class="agregar" data-nombre="Huevo adicional" data-precio="500">Huevo - $500</button>
+                <button class="agregar" data-nombre="Jamón y queso adicional" data-precio="1000">Jamón y queso - $1.000</button>
+                <button class="agregar" data-nombre="Cheddar adicional" data-precio="1000">Cheddar - $1.000</button>
+                <button class="agregar" data-nombre="Lechuga o tomate adicional" data-precio="1000">Lechuga o tomate - $1.000</button>
+            </div>
+
+            <!-- BEBIDAS, SNACKS Y BEBIDAS ALCOHÓLICAS -->
+            <div class="producto" id="bebidas">
+                <h3>🥤 Bebidas sin alcohol</h3>
+                <p>Bebidas bien frías para acompañar tu pedido.</p>
+                <button class="agregar" data-nombre="Baggio chico" data-precio="800">Baggio chico - $800</button>
+                <button class="agregar" data-nombre="Agua Manaos chica" data-precio="800">Agua Manaos chica - $800</button>
+                <button class="agregar" data-nombre="Agua Manaos 2 litros" data-precio="1400">Agua Manaos 2 Lts - $1400</button>
+                <button class="agregar" data-nombre="Powerade manzana 500cc" data-precio="1900">Powerade manzana 500cc - $1900</button>
+                <button class="agregar" data-nombre="Speed 250cc" data-precio="2000">Speed 250 - $2000</button>
+                <button class="agregar" data-nombre="Monster Mango Loco" data-precio="3500">Monster Mango Loco - $3500</button>
+                <button class="agregar" data-nombre="Coca Sprite Fanta 600cc" data-precio="2000">Coca / Sprite / Fanta 600cc - $2000</button>
+                <button class="agregar" data-nombre="Baggio 1 litro" data-precio="3000">Baggio 1 Lts - $3000</button>
+                <button class="agregar" data-nombre="Coca 2.25 litros" data-precio="5400">Coca 2,25 Lts - $5400</button>
+                <button class="agregar" data-nombre="Coca retornable" data-precio="4000">Coca retornable - $4000</button>
+            </div>
+
+            <div class="producto">
+                <h3>🍺 Cervezas</h3>
+                <p>Bien frías.</p>
+                <button class="agregar" data-nombre="Grolsch" data-precio="4200">Grolsch - $4200</button>
+                <button class="agregar" data-nombre="Imperial" data-precio="3700">Imperial - $3700</button>
+                <button class="agregar" data-nombre="Latón Schneider" data-precio="3800">Latón Schneider - $3800</button>
+                <button class="agregar" data-nombre="Latón Miller" data-precio="4800">Latón Miller - $4800</button>
+                <button class="agregar" data-nombre="Brahma 1 litro" data-precio="4500">Brahma 1 Lts - $4500</button>
+            </div>
+
+            <div class="producto">
+                <h3>🍷 Vinos y champagne</h3>
+                <p>Para disfrutar o regalar.</p>
+                <button class="agregar" data-nombre="Federico de Alvear Champagne" data-precio="7000">Federico de Alvear Champagne - $7000</button>
+                <button class="agregar" data-nombre="Santa Filomena" data-precio="4300">Santa Filomena - $4300</button>
+                <button class="agregar" data-nombre="Suter vino blanco dulce" data-precio="4300">Suter vino blanco dulce - $4300</button>
+                <button class="agregar" data-nombre="Portillo Malbec" data-precio="6800">Portillo vino tinto Malbec - $6800</button>
+                <button class="agregar" data-nombre="Colon Selection Dulce Fresco" data-precio="7500">Vino tinto Colón Selection Dulce Fresco - $7500</button>
+            </div>
+
+            <div class="producto">
+                <h3>🍸 Smirnoff y Vodkas saborizados</h3>
+                <p>Opciones especiales.</p>
+                <button class="agregar" data-nombre="Smirnoff Ice Red Berries lata" data-precio="4200">Smirnoff Ice Red Berries lata - $4200</button>
+                <button class="agregar" data-nombre="Smirnoff Ice Original Lemon lata" data-precio="4200">Smirnoff Ice Original Lemon lata - $4200</button>
+                <button class="agregar" data-nombre="Smirnoff Tamarindo Spicy 700cc" data-precio="15000">Smirnoff Tamarindo Spicy 700cc - $15000</button>
+                <button class="agregar" data-nombre="Smirnoff Raspberry 700cc" data-precio="15000">Smirnoff Raspberry 700cc - $15000</button>
+                <button class="agregar" data-nombre="Vodka Plato Volador Caramelo 750ml" data-precio="17000">Vodka Plato Volador Caramelo 750ml - $17000</button>
+                <button class="agregar" data-nombre="Vodka Plato Volador Uva 750ml" data-precio="17000">Vodka Plato Volador Uva 750ml - $17000</button>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- CARRITO DE COMPRAS -->
+    <section class="carrito">
+        <h2>🛒 Tu pedido</h2>
+        <div id="lista-carrito">
+            <p>Tu carrito está vacío</p>
+        </div>
+        <h3 id="total">Total: $0</h3>
+        <a class="whatsapp" id="enviar-pedido" href="#">Enviar pedido por WhatsApp 💬</a>
+    </section>
+
+    <!-- INFORMACIÓN LOCAL -->
+    <section class="info-local">
+        <h2>Kiosco La Gitana</h2>
+        <p>🍔 Comidas rápidas • 🥤 Bebidas • 🍬 Golosinas</p>
+        <p>🕒 Estamos todos los días de 7:30 a 22:30 hs</p>
+        <p>🌙 Viernes y sábados hasta las 5/6 am</p>
+        <p>📍 Curapaligüe 1417 - Tapiales</p>
+        <p>📲 Pedidos por WhatsApp</p>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>📍 Curapaligüe 1417 - Tapiales</p>
+        <p>📞 Pedidos: 11 3701-4615</p>
+        <p>© Kiosco La Gitana</p>
+    </footer>
+
+    <!-- BOTÓN FLOTANTE Y SCRIPT -->
+    <a class="whatsapp-flotante" href="https://wa.me/541137014615" target="_blank" rel="noopener noreferrer">💬</a>
+    <script src="script/script.js"></script>
+
+</body>
+</html>
